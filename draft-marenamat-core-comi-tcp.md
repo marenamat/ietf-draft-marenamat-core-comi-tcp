@@ -21,8 +21,8 @@ venue:
   type: "Working Group"
   mail: "core@ietf.org"
   arch: "https://mailarchive.ietf.org/arch/browse/core/"
-  github: "marenamat/ietf-draft-marenamet-core-comi-tcp"
-  latest: "https://marenamat.github.io/ietf-draft-marenamet-core-comi-tcp/draft-marenamat-core-comi-tcp.html"
+  github: "marenamat/ietf-draft-marenamat-core-comi-tcp"
+  latest: "https://marenamat.github.io/ietf-draft-marenamat-core-comi-tcp/draft-marenamat-core-comi-tcp.html"
 
 author:
   - name: Maria Matejka
