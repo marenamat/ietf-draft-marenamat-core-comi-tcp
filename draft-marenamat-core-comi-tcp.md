@@ -8,19 +8,19 @@ number:
 date:
 consensus: true
 v: 3
-area: AREA
-workgroup: WG Working Group
+area: "Web and Internet Transport"
+workgroup: "Constrained RESTful Environments"
 keyword:
  - next generation
  - unicorn
  - AI-native
 venue:
-  group: WG
-  type: Working Group
-  mail: WG@example.com
-  arch: https://example.com/WG
-  github: USER/REPO
-  latest: https://example.com/LATEST
+  group: "Constrained RESTful Environments"
+  type: "Working Group"
+  mail: "core@ietf.org"
+  arch: "https://mailarchive.ietf.org/arch/browse/core/"
+  github: "marenamat/ietf-draft-marenamet-core-comi-tcp"
+  latest: "https://marenamat.github.io/ietf-draft-marenamet-core-comi-tcp/draft-marenamat-core-comi-tcp.html"
 
 author:
  -
